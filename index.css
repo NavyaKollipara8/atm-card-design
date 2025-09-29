@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+section {
+  height: 150px;
+  width: 250px;
+  border: solid;
+  border-radius: 10px;
+  background-image: url("https://pbs.twimg.com/ext_tw_video_thumb/1834205914242404353/pu/img/RVMOR7VsTzesy5C0.jpg:large");
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  color: white;
+  transition: all 2s ease;
+}
+
+#bankName {
+  /* height: 10%; */
+  /* border: solid white; */
+  text-align: end;
+  padding-right: 5px;
+}
+
+#chip_container {
+  /* height: 20%; */
+  /* border: solid white; */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0;
+}
+
+img {
+  height: 30px;
+  width: 30px;
+}
+#date_container {
+  display: flex;
+  justify-content: space-around;
+
+  article {
+    font-size: 7px;
+  }
+}
+
+#date_container article:nth-child(2) {
+  display: flex;
+  gap: 7px;
+  p {
+    font-size: 7px;
+    width: 20px;
+    display: grid;
+    place-items: center;
+
+    /* border: solid white; */
+  }
+}
+
+#card_number_container {
+  text-align: center;
+}
+
+#holder_name {
+  padding-left: 10px;
+}
+
+section:hover #front_Side {
+  display: none;
+}
+
+section:hover {
+  transform: rotateY(360deg);
+}
+
+#back_side {
+  display: none;
+  text-align: center;
+  border: solid;
+  background-color: black;
+}
+
+#back_side p:last-child{
+    display: none;
+}
+
+#back_side p:first-child:hover+p{
+    display: block;
+}
+section:hover #back_side {
+  display: block;
+}
